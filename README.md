@@ -7,7 +7,7 @@ Prerequisites:
 
 Instructions:
 1. Clone the repository
-2. Build and install the package
+2. Build and install the package:
 ```
 makepkg -si
 ```
