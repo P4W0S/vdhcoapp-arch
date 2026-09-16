@@ -1,0 +1,13 @@
+post_install() {
+    /opt/vdhcoapp/vdhcoapp install --system || cat <<EOF
+==> Run manually: sudo vdhcoapp install --system
+EOF
+}
+
+post_upgrade() {
+    post_install
+}
+
+pre_remove() {
+    /opt/vdhcoapp/vdhcoapp uninstall --system || true
+}
