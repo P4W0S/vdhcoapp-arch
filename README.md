@@ -3,7 +3,7 @@
 This repository is intended solely for repackaging vdhcoapp for Arch Linux.
 
 Prerequisites: 
-- `makepkg` (provided by `pacman`)
+- `makepkg`, `debugedit`, `fakeroot`
 
 Instructions:
 1. Clone the repository
